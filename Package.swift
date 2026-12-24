@@ -16,7 +16,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.1")
+            .upToNextMinor(from: "15.21.0")
         ),
         .package(
             url: "https://github.com/cloudadrd/zMaticooPodSpec.git",
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPZMaticooAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-ZMaticoo/releases/download/15.20.0/TPZMaticooAdapter-15.20.0.xcframework.zip",
-            checksum: "d4390c530b8e40afd94678f68828c8e11fc6d552a70dfdca86d13afeb3a9eb37"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-ZMaticoo/releases/download/15.21.0/TPZMaticooAdapter-15.21.0.xcframework.zip",
+            checksum: "75749442bfdc69fa42688038241a4ccae5ca67fc7c9a8f8eb4501621a427184a"
         ),
     ]
 )
